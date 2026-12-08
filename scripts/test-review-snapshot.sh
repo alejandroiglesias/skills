@@ -1,9 +1,9 @@
 #!/usr/bin/env bash
-# Behavioral test for skills/review-code/scripts/snapshot.sh, in throwaway repositories.
+# Behavioral test for skills/code-review/scripts/snapshot.sh, in throwaway repositories.
 set -uo pipefail
 
 REPO="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
-SNAP="$REPO/skills/review-code/scripts/snapshot.sh"
+SNAP="$REPO/skills/code-review/scripts/snapshot.sh"
 T="$(mktemp -d "${TMPDIR:-/tmp}/test-review-snapshot.XXXXXX")"
 trap 'rm -rf "$T"' EXIT
 export GIT_CONFIG_GLOBAL=/dev/null GIT_CONFIG_NOSYSTEM=1
@@ -50,11 +50,11 @@ bash "$SNAP" clean "$(field dir)" >/dev/null
 out="$(bash "$SNAP" pr 7 main)"; ok "pr diff has the PR head" "grep -qxF '+committed' '$(field diff)'"
 one="$(field dir)"; out="$(bash "$SNAP" pr 7 main)"; ok "the same PR can be snapshotted twice" "[ -s '$(field diff)' ]"
 bash "$SNAP" clean "$one" >/dev/null; bash "$SNAP" clean "$(field dir)" >/dev/null
-ok "pr leaves no refs behind" "! git for-each-ref | grep -q refs/review-code"
+ok "pr leaves no refs behind" "! git for-each-ref | grep -q refs/code-review"
 
 out="$(bash "$SNAP" pr 7 main)"; dir="$(field dir)"
 (cd "$T" && bash "$SNAP" clean "$dir") >/dev/null 2>&1
-ok "clean works from outside the repo" "[ ! -e '$dir' ] && [ \$(git worktree list | wc -l) -eq 1 ] && ! git for-each-ref | grep -q refs/review-code"
+ok "clean works from outside the repo" "[ ! -e '$dir' ] && [ \$(git worktree list | wc -l) -eq 1 ] && ! git for-each-ref | grep -q refs/code-review"
 
 git_q reset --hard; git clean -fdq; out="$(bash "$SNAP" local main)"
 ok "a clean tree is reviewed at HEAD itself" "[ \"$(field head)\" = \"$(git rev-parse HEAD)\" ]"

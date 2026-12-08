@@ -1,6 +1,6 @@
 # Writing Style
 
-Shared by `review-code`, `git-workflow` and `issue-workflow`. Adapted from
+Shared by `code-review`, `git-workflow` and `issue-workflow`. Adapted from
 the `asd-ste100` and `i-have-adhd` skills. These are defaults: break one when
 following it makes the text less clear or sound artificial.
 

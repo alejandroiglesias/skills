@@ -4,7 +4,7 @@
 set -euo pipefail
 cd "$(dirname "${BASH_SOURCE[0]}")/.."
 
-first=skills/review-code/references/writing-style.md
+first=skills/code-review/references/writing-style.md
 failed=0
 for skill in git-workflow issue-workflow; do
   cmp "$first" "skills/$skill/references/writing-style.md" || failed=1

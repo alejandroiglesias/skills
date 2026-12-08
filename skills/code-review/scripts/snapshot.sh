@@ -13,8 +13,8 @@ die() { echo "snapshot.sh: $*" >&2; exit 1; }
 
 clean() {
   local dir=$1 ref repo
-  [[ $dir == */review-code.* && -f $dir/.review-code ]] || die "not a snapshot folder: $dir"
-  ref=$(cat "$dir/.review-code")
+  [[ $dir == */code-review.* && -f $dir/.code-review ]] || die "not a snapshot folder: $dir"
+  ref=$(cat "$dir/.code-review")
   repo=$(cat "$dir/.repo")
   [ -d "$dir/worktree" ] && git --git-dir="$repo" worktree remove --force "$dir/worktree"
   [ -n "$ref" ] && git --git-dir="$repo" update-ref -d "$ref"
@@ -40,8 +40,8 @@ esac
 top=$(git rev-parse --show-toplevel) || die "not inside a git repository"
 cd "$top"
 base_tip=$(base_commit "$base_name")
-dir=$(mktemp -d /tmp/review-code.XXXXXX)
-: > "$dir/.review-code"
+dir=$(mktemp -d /tmp/code-review.XXXXXX)
+: > "$dir/.code-review"
 (cd "$(git rev-parse --git-common-dir)" && pwd) > "$dir/.repo"
 trap '[ $? -eq 0 ] || clean "$dir"' EXIT
 
@@ -55,7 +55,7 @@ case "$mode" in
     rm -f "$dir/index"
     head=$(commit_of HEAD)
     if [ "$tree" != "$(git rev-parse 'HEAD^{tree}')" ]; then
-      head=$(git -c user.name=review-code -c user.email=review-code@localhost commit-tree "$tree" -p HEAD -m snapshot)
+      head=$(git -c user.name=code-review -c user.email=code-review@localhost commit-tree "$tree" -p HEAD -m snapshot)
     fi
     ;;
   branch)
@@ -63,8 +63,8 @@ case "$mode" in
     head=$(commit_of "refs/remotes/$remote/$2")
     ;;
   pr)
-    ref="refs/review-code/$(basename "$dir")"
-    echo "$ref" > "$dir/.review-code"
+    ref="refs/code-review/$(basename "$dir")"
+    echo "$ref" > "$dir/.code-review"
     git fetch --quiet "$remote" "+refs/pull/$2/head:$ref" || die "cannot fetch PR $2"
     head=$(commit_of "$ref")
     ;;

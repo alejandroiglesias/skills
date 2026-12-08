@@ -7,6 +7,7 @@ Reusable skills for compatible coding agents. Each skill lives in its own direct
 | Skill | What it is for |
 | --- | --- |
 | [`basic-memory-vault-access`](skills/basic-memory-vault-access/SKILL.md) | Routes all access to the user's Obsidian Second Brain through Basic Memory MCP, including verification and explicit fallback handling. |
+| [`code-review`](skills/code-review/SKILL.md) | Reviews a PR, a branch or local work with independent reviewers on several models, proves each finding, and ranks them with paste-ready comments or a fix list. |
 | [`composition-first-architecture`](skills/composition-first-architecture/SKILL.md) | Guides architecture toward reusing, composing, and adapting mature components before building custom infrastructure. |
 | [`eli5`](skills/eli5/SKILL.md) | Creates a simple, visual HTML explanation for someone with no prior knowledge of the topic. |
 | [`git-workflow`](skills/git-workflow/SKILL.md) | Takes a change from branch to commit to pull request, following the repo's base, naming and template, without agent signatures. |
@@ -15,7 +16,6 @@ Reusable skills for compatible coding agents. Each skill lives in its own direct
 | [`morning`](skills/morning/SKILL.md) | Runs a context-aware morning interview and records priorities and direction in today's Obsidian Daily Note. |
 | [`night`](skills/night/SKILL.md) | Runs an end-of-day interview that compares plans with outcomes and prepares a smoother start for tomorrow. |
 | [`preventing-agent-regressions`](skills/preventing-agent-regressions/SKILL.md) | Turns verified, repeatable agent mistakes into corrected behavior and narrowly scoped project instructions. |
-| [`review-code`](skills/review-code/SKILL.md) | Reviews a PR, a branch or local work with independent reviewers on several models, proves each finding, and ranks them with paste-ready comments or a fix list. |
 | [`ub-mode`](skills/ub-mode/SKILL.md) | Applies Uncle Bob Martin's methodology: reduced principles for making code work, making it right, and following practice, including TDD, CRAP scores, duplication checks, and mutation testing. |
 | [`weekly`](skills/weekly/SKILL.md) | Guides a weekly review, identifies patterns, defines the week's focus, and turns decisions into concrete tasks. |
 | [`workflow-retrospective`](skills/workflow-retrospective/SKILL.md) | Extracts durable collaboration and workflow lessons after substantial work and proposes approved updates to project instructions. |
@@ -46,8 +46,8 @@ The repository is not limited to the skills that currently exist. Add a new `ski
 | [`scripts/install.sh`](scripts/install.sh) | Installs skills from this checkout globally with the `skills` CLI and forwards any additional CLI arguments. |
 | [`scripts/list-skills.sh`](scripts/list-skills.sh) | Prints a sorted list of every `SKILL.md` discovered under `skills/`, from any working directory. |
 | [`scripts/test-carry-changes.sh`](scripts/test-carry-changes.sh) | Tests the `git-workflow` script that moves uncommitted edits to a new branch, including that untracked secrets and other stashes stay untouched. |
-| [`scripts/test-review-snapshot.sh`](scripts/test-review-snapshot.sh) | Tests the `review-code` snapshot script in throwaway repositories, including that the user's tree, index, stash and refs stay untouched. |
-| [`scripts/test-shared-files.sh`](scripts/test-shared-files.sh) | Fails when the copies of `writing-style.md` in `review-code`, `git-workflow` and `issue-workflow` differ. |
+| [`scripts/test-review-snapshot.sh`](scripts/test-review-snapshot.sh) | Tests the `code-review` snapshot script in throwaway repositories, including that the user's tree, index, stash and refs stay untouched. |
+| [`scripts/test-shared-files.sh`](scripts/test-shared-files.sh) | Fails when the copies of `writing-style.md` in `code-review`, `git-workflow` and `issue-workflow` differ. |
 | [`scripts/test-skill-size.sh`](scripts/test-skill-size.sh) | Fails when any discovered `SKILL.md` reaches 20,000 bytes. |
 
 ## Install

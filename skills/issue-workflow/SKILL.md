@@ -14,7 +14,7 @@ people notice. The details let a developer or coding agent start without
 asking anyone.
 
 For labels, types, sub-issues, projects and other fields, use
-`github-issues`. For review comments on code, use `review-code`.
+`github-issues`. For review comments on code, use `code-review`.
 
 | Task | Read | Result |
 | --- | --- | --- |
