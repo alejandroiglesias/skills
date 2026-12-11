@@ -27,17 +27,16 @@ what this conversation changed or why.
 
 ## Models
 
-| Model               | T3 instance                                       | Model id                                 | Option                   |
-| ------------------- | ------------------------------------------------- | ---------------------------------------- | ------------------------ |
-| GPT-6.2 Astra       | `codex`                                           | `gpt-6.2-astra`                          | `reasoningEffort: high`  |
-| Gemini 4 Neon       | the Google instance that lists it (`antigravity`) | `gemini-4-neon`                          | `thought_level: high`    |
-| Claude Opus 5.5     | `claudeAgent`                                     | `claude-opus-5-5`                        | `effort: xhigh`          |
-| Grok 4.7            | `grok`                                            | `grok-4.7`                               | `reasoningEffort: xhigh` |
-| DeepSeek V4.1 Flash | `opencode`                                        | `opencode/deepseek-v4.1-flash-free`      | `variant: max`           |
+| Model           | T3 instance                                       | Model id          | Option                   |
+| --------------- | ------------------------------------------------- | ----------------- | ------------------------ |
+| GPT-6.2 Astra   | `codex`                                           | `gpt-6.2-astra`   | `reasoningEffort: high`  |
+| Gemini 4 Neon   | the Google instance that lists it (`antigravity`) | `gemini-4-neon`   | `thought_level: high`    |
+| Claude Opus 5.5 | `claudeAgent`                                     | `claude-opus-5-5` | `effort: xhigh`          |
+| Grok 4.7        | `grok`                                            | `grok-4.7`        | `reasoningEffort: xhigh` |
 
 Look the models up with T3's `orchestrator_capabilities`. Its plain list is
 short: for a model it doesn't show, call it with `search` (`"astra"`,
-`"neon"`, `"opus"`, `"grok"`, `"deepseek"`). Use an enabled instance that can
+`"neon"`, `"opus"`, `"grok"`). Use an enabled instance that can
 run child tasks.
 
 - **The model isn't listed:** skip it. Never put another model in its place.

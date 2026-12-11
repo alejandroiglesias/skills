@@ -32,12 +32,11 @@ never changes the count, a one-line change included.
 
 | Change | Reviewers |
 | --- | --- |
-| A PR or a pushed branch | 3 angles × all 5 models = 15 |
+| A PR or a pushed branch | 3 angles × all 4 models = 12 |
 | Local work | 3 angles × 1 model, from a different provider than the one that wrote the code |
-| Local work, and the user asks for a full or multi-model review | 15 |
+| Local work, and the user asks for a full or multi-model review | 12 |
 
-The models are GPT-6.2 Astra, Gemini 4 Neon, Claude Opus 5.5, Grok 4.7 and
-DeepSeek V4.1 Flash.
+The models are GPT-6.2 Astra, Gemini 4 Neon, Claude Opus 5.5 and Grok 4.7.
 [reviewers.md](references/reviewers.md) has their settings, and what to do
 when one is missing.
 
@@ -51,7 +50,7 @@ Work through the steps in order, and read each file when its step starts.
    every reviewer has reported or failed.
 3. **Aggregate** by angle. Within an angle, merge duplicates into one entry
    tagged with every model that raised it (`Claude, GPT`). A finding from one
-   model counts as much as one from five. Rule on every "Declined to judge"
+   model counts as much as one from four. Rule on every "Declined to judge"
    line: prove and rank it, or drop it with the reason.
 4. **Read the code and run the tests** in the worktree. For each test-gap
    claim, remove or invert the new line in a copy of it, and run the tests. If
