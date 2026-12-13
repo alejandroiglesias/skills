@@ -29,7 +29,7 @@ what this conversation changed or why.
 
 | Model           | T3 instance                                       | Model id          | Option                   |
 | --------------- | ------------------------------------------------- | ----------------- | ------------------------ |
-| GPT-6.2 Astra   | `codex`                                           | `gpt-6.2-astra`   | `reasoningEffort: high`  |
+| GPT-6.3 Astra   | `codex`                                           | `gpt-6.3-astra`   | `reasoningEffort: high`  |
 | Gemini 4 Neon   | the Google instance that lists it (`antigravity`) | `gemini-4-neon`   | `thought_level: high`    |
 | Claude Opus 5.5 | `claudeAgent`                                     | `claude-opus-5-5` | `effort: xhigh`          |
 | Grok 4.7        | `grok`                                            | `grok-4.7`        | `reasoningEffort: xhigh` |

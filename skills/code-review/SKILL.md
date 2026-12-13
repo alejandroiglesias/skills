@@ -36,7 +36,7 @@ never changes the count, a one-line change included.
 | Local work | 3 angles × 1 model, from a different provider than the one that wrote the code |
 | Local work, and the user asks for a full or multi-model review | 12 |
 
-The models are GPT-6.2 Astra, Gemini 4 Neon, Claude Opus 5.5 and Grok 4.7.
+The models are GPT-6.3 Astra, Gemini 4 Neon, Claude Opus 5.5 and Grok 4.7.
 [reviewers.md](references/reviewers.md) has their settings, and what to do
 when one is missing.
 
