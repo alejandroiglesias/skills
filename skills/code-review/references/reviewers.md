@@ -44,11 +44,6 @@ run child tasks.
 - **The model is listed without the effort in the table:** use the highest
   one listed.
 
-**Local work with one model:** take the first row whose provider didn't write
-the code. Code you wrote in this conversation has your provider. If nobody
-knows who wrote it, take the first row. When that model is skipped, take the
-next row that qualifies.
-
 ## Spawn
 
 In one message, call T3's `delegate_task` once per brief and model, with
