@@ -27,13 +27,13 @@ what this conversation changed or why.
 
 ## Models
 
-| Model           | T3 instance                                       | Model id          | Option                   |
-| --------------- | ------------------------------------------------- | ----------------- | ------------------------ |
-| GPT-6.3 Astra   | `codex`                                           | `gpt-6.3-astra`   | `reasoningEffort: high`  |
-| Gemini 4 Neon   | the Google instance that lists it (`antigravity`) | `gemini-4-neon`   | `thought_level: high`    |
-| Claude Opus 5.5 | `claudeAgent`                                     | `claude-opus-5-5` | `effort: xhigh`          |
-| Grok 4.7        | `grok`                                            | `grok-4.7`        | `reasoningEffort: xhigh` |
-| SWE-2.1 Medium  | `acpRegistry_devin`                               | `swe-2-1-medium`  | `thought_level: xhigh`   |
+| Model            | T3 instance                                       | Model id           | Option                   |
+| ---------------- | ------------------------------------------------- | ------------------ | ------------------------ |
+| GPT-6.3 Astra    | `codex`                                           | `gpt-6.3-astra`    | `reasoningEffort: high`  |
+| Gemini 4 Neon    | the Google instance that lists it (`antigravity`) | `gemini-4-neon`    | `thought_level: high`    |
+| Claude Opus 5.5  | `claudeAgent`                                     | `claude-opus-5-5`  | `effort: xhigh`          |
+| Grok 4.7         | `grok`                                            | `grok-4.7`         | `reasoningEffort: xhigh` |
+| SWE-2.1 Priority | `acpRegistry_devin`                               | `swe-2-1-priority` | `thought_level: xhigh`   |
 
 Look the models up with T3's `orchestrator_capabilities`. Its plain list is
 short: for a model it doesn't show, call it with `search` (`"astra"`,
