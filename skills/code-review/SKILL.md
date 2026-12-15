@@ -33,7 +33,7 @@ whoever wrote it. The size of the diff never changes the count, a one-line
 change included.
 
 The models are GPT-6.3 Astra, Gemini 4 Neon, Claude Opus 5.5, Grok 4.7,
-SWE-2.1 Priority and DeepSeek V4.1 Flash 1214.
+SWE-2.1 Medium and DeepSeek V4.1 Flash 1214.
 [reviewers.md](references/reviewers.md) has their settings, and what to do
 when one is missing.
 

@@ -33,7 +33,7 @@ what this conversation changed or why.
 | Gemini 4 Neon            | the Google instance that lists it (`antigravity`) | `gemini-4-neon`                   | `thought_level: high`    |
 | Claude Opus 5.5          | `claudeAgent`                                     | `claude-opus-5-5`                 | `effort: xhigh`          |
 | Grok 4.7                 | `grok`                                            | `grok-4.7`                        | `reasoningEffort: xhigh` |
-| SWE-2.1 Priority         | `acpRegistry_devin`                               | `swe-2-1-priority`                | `thought_level: high`    |
+| SWE-2.1 Medium           | `acpRegistry_devin`                               | `swe-2-1-medium`                  | `thought_level: high`    |
 | DeepSeek V4.1 Flash 1214 | `opencode`                                        | `opencode-go/deepseek-v4.1-flash` | `variant: max`           |
 
 Look the models up with T3's `orchestrator_capabilities`. Its plain list is
