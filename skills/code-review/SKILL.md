@@ -28,12 +28,12 @@ For feedback someone left on the user's PR, use `receiving-code-review`.
 ## Who Reviews
 
 Three angles: **Standards**, **Spec** and **Quality**. Every change gets all 3
-angles × all 5 models = 15 reviewers: a PR, a pushed branch or local work,
+angles × all 6 models = 18 reviewers: a PR, a pushed branch or local work,
 whoever wrote it. The size of the diff never changes the count, a one-line
 change included.
 
-The models are GPT-6.3 Astra, Gemini 4 Neon, Claude Opus 5.5, Grok 4.7 and
-SWE-2.1 Priority.
+The models are GPT-6.3 Astra, Gemini 4 Neon, Claude Opus 5.5, Grok 4.7,
+SWE-2.1 Priority and DeepSeek V4.1 Flash 1214.
 [reviewers.md](references/reviewers.md) has their settings, and what to do
 when one is missing.
 
@@ -47,7 +47,7 @@ Work through the steps in order, and read each file when its step starts.
    every reviewer has reported or failed.
 3. **Aggregate** by angle. Within an angle, merge duplicates into one entry
    tagged with every model that raised it (`Claude, GPT`). A finding from one
-   model counts as much as one from all five. Rule on every "Declined to judge"
+   model counts as much as one from all six. Rule on every "Declined to judge"
    line: prove and rank it, or drop it with the reason.
 4. **Read the code and run the tests** in the worktree. For each test-gap
    claim, remove or invert the new line in a copy of it, and run the tests. If
@@ -62,7 +62,7 @@ Work through the steps in order, and read each file when its step starts.
 
 | Excuse or mistake | What to do |
 | --- | --- |
-| "It's one line, delegating costs more than it saves" | Spawn all 15. Size and hurry never exempt a change. |
+| "It's one line, delegating costs more than it saves" | Spawn all 18. Size and hurry never exempt a change. |
 | Dropping models because the user is in a hurry | Reviewers run in parallel. Only the user's explicit request for fewer changes the count. |
 | Checking out the PR, or stashing edits, in the user's tree | The snapshot script |
 | Reading the code first "to write a better brief" | Briefs need paths, SHAs and the spec |
