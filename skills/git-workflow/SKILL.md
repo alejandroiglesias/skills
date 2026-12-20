@@ -1,7 +1,7 @@
 ---
 name: git-workflow
 author: Alejandro Garcia Iglesias (@alejandroiglesias)
-description: Use when creating, naming or checking a git branch, choosing its base, committing, writing or reviewing a commit message, reverting a commit, or opening, drafting or rewriting a pull request (PR) title or description.
+description: Use when creating, naming or checking a git branch, choosing its base, committing, writing or reviewing a commit message, reverting a commit, drafting or revising a pull request (PR) title or description, opening a PR, choosing a merge method or merging a PR.
 ---
 
 # Git Workflow
@@ -12,8 +12,8 @@ Take a change from branch to pull request. Do only the stages the user asked
 for. **Core principle:** the repo's own conventions pick the base, the names
 and the template. The defaults here fill what the repo leaves open.
 
-For a separate worktree use `using-git-worktrees`. To decide how to integrate
-finished work use `finishing-a-development-branch`.
+For a separate worktree use `using-git-worktrees`. To decide whether to merge locally
+or open a PR use `finishing-a-development-branch`.
 
 ## Stages
 
@@ -22,6 +22,18 @@ finished work use `finishing-a-development-branch`.
 | Branch | [branch.md](references/branch.md) | A checked name, off the right base |
 | Commit | [commit.md](references/commit.md) | One logical change per commit |
 | PR | [pull-request.md](references/pull-request.md) | A title for the changelog, a description a reviewer can act on |
+
+## Merging a PR
+
+Prefer **Squash and merge** when several commits tell one story.
+**Rebase and merge** is a good fit for a single well-described commit
+or a series of independently useful commits.
+Follow the user's explicit choice and the repo's merge policy. Opening a
+PR leaves it open until the user asks to merge.
+
+When squashing, use the PR title as the subject. Summarize why the change
+was needed and capture non-obvious constraints or edge cases from the diff
+and review in the body. Follow the [commit message conventions](references/commit.md).
 
 ## The Base
 

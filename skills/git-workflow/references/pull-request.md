@@ -3,8 +3,8 @@
 1. **Check the work.** Read `git status` and the diff against the base. Run
    the project's lint and tests. If one fails, stop and show the failure.
    Check that the branch has no open PR.
-2. **Title:** a commit header (see [commit.md](commit.md)), since it becomes
-   the squash commit.
+2. **Title:** a commit header (see [commit.md](commit.md)), ready to use as
+   the squash subject.
 3. **Body:** the sections below, checked with "Check the Draft" in
    [writing-style.md](writing-style.md). Write it to a temporary file.
    [pr-example.md](pr-example.md) shows one.
