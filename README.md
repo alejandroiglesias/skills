@@ -13,6 +13,7 @@ Reusable skills for compatible coding agents. Each skill lives in its own direct
 | [`git-workflow`](skills/git-workflow/SKILL.md) | Takes a change from branch to commit to pull request, following the repo's base, naming and template, without agent signatures. |
 | [`implement-plan-with-subagents`](skills/implement-plan-with-subagents/SKILL.md) | Executes an existing development plan through worker and reviewer subagents with passive waits and focused review rounds. |
 | [`issue-workflow`](skills/issue-workflow/SKILL.md) | Writes GitHub issues and status updates that open in plain words, and publishes only the exact text the user approved. |
+| [`mcea-audit`](skills/mcea-audit/SKILL.md) | Audits AI alignment using the Maqasid Constitutional Execution Architecture (MCEA). Translates its principles into technical checks, evidence-based findings, and recommendations you can verify. |
 | [`morning`](skills/morning/SKILL.md) | Runs a context-aware morning interview and records priorities and direction in today's Obsidian Daily Note. |
 | [`night`](skills/night/SKILL.md) | Runs an end-of-day interview that compares plans with outcomes and prepares a smoother start for tomorrow. |
 | [`preventing-agent-regressions`](skills/preventing-agent-regressions/SKILL.md) | Turns verified, repeatable agent mistakes into corrected behavior and narrowly scoped project instructions. |
