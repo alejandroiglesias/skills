@@ -32,8 +32,8 @@ angles × all 6 models = 18 reviewers: a PR, a pushed branch or local work,
 whoever wrote it. The size of the diff never changes the count, a one-line
 change included.
 
-The models are GPT-6.3 Astra, Gemini 4 Neon, Claude Opus 5.5, Grok 4.7,
-SWE-2.1 Medium and DeepSeek V4.1 Flash 1214.
+The models are GPT-6.3 Astra, Gemini 4 Neon, Claude Opus 5.6, Grok 4.7,
+SWE-2.1 Priority and DeepSeek V4.1 Flash 1214.
 [reviewers.md](references/reviewers.md) has their settings, and what to do
 when one is missing.
 
@@ -60,15 +60,15 @@ Work through the steps in order, and read each file when its step starts.
 
 ## Common Mistakes
 
-| Excuse or mistake | What to do |
-| --- | --- |
-| "It's one line, delegating costs more than it saves" | Spawn all 18. Size and hurry never exempt a change. |
-| Dropping models because the user is in a hurry | Reviewers run in parallel. Only the user's explicit request for fewer changes the count. |
-| Checking out the PR, or stashing edits, in the user's tree | The snapshot script |
-| Reading the code first "to write a better brief" | Briefs need paths, SHAs and the spec |
-| A shorter or reworded brief for one model | The same brief, word for word |
-| Ranking a finding higher because several models raised it | Prove it like any other |
-| Signing a comment as the agent | Comments are the user's: [writing-style.md](references/writing-style.md) |
-| Posting a review because the user asked for one | Post only the exact text the user approved |
+| Excuse or mistake                                          | What to do                                                                               |
+| ---------------------------------------------------------- | ---------------------------------------------------------------------------------------- |
+| "It's one line, delegating costs more than it saves"       | Spawn all 18. Size and hurry never exempt a change.                                      |
+| Dropping models because the user is in a hurry             | Reviewers run in parallel. Only the user's explicit request for fewer changes the count. |
+| Checking out the PR, or stashing edits, in the user's tree | The snapshot script                                                                      |
+| Reading the code first "to write a better brief"           | Briefs need paths, SHAs and the spec                                                     |
+| A shorter or reworded brief for one model                  | The same brief, word for word                                                            |
+| Ranking a finding higher because several models raised it  | Prove it like any other                                                                  |
+| Signing a comment as the agent                             | Comments are the user's: [writing-style.md](references/writing-style.md)                 |
+| Posting a review because the user asked for one            | Post only the exact text the user approved                                               |
 
 More in [mistakes.md](references/mistakes.md).
