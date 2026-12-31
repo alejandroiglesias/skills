@@ -29,7 +29,7 @@ what this conversation changed or why.
 
 | Model                    | T3 instance         | Model id                          | Option                    |
 | ------------------------ | ------------------- | --------------------------------- | ------------------------- |
-| Claude Opus 5.6          | `claudeAgent`       | `claude-opus-5-6`                 | `effort: medium`          |
+| Claude Opus 5.6          | `claudeAgent`       | `claude-opus-5-6`                 | `effort: high`            |
 | Gemini 4 Neon            | `antigravity`       | `gemini-4-neon`                   | `thought_level: high`     |
 | GPT-6.3 Astra            | `codex`             | `gpt-6.3-astra`                   | `reasoningEffort: medium` |
 | DeepSeek V4.1 Flash 1214 | `opencode`          | `opencode-go/deepseek-v4.1-flash` | `variant: max`            |
